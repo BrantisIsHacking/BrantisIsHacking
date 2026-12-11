@@ -14,16 +14,14 @@
 
 ## 🤖 About Me
 
-I'm a Computer Science and Data Science student at Rutgers Honors College (minors in Math and Statistics) working toward a career in **software engineering**, **data science** or **machine learning**. I build applied AI systems, especially **retrieval-augmented generation (RAG)** and **LLM** pipelines, and I care about making them work reliably for the people who use them.
+Computer Science and Data Science student at **Rutgers Honors College** (graduating May 2028) who builds full-stack web apps and AI systems.
 
-- 🏆 **NASA Space Apps 2026 Global Nominee:** won 2 awards at NASA Space Apps NYC for [Tranquility Base](https://github.com/rohansh2017/Space-Apps-2026), a lunar landing site navigator, and advanced to the global stage
-- 🅿️ **Gemini Campus Club Case Study:** 1 of 10 students representing Rutgers, building [RU ParkSmart](https://github.com/BrantisIsHacking/ru-parksmart), a permit-aware campus parking app
-- 🔭 **Now:** AI Studio Fellow with **Zayi**, co-building a research assistant that cites its sources (95% top-5 retrieval; fully correct answers up from 27 to 32 of 40)
-- 🎓 **Break Through Tech AI/ML Fellow**, with Cornell University's Machine Learning Foundations certificate
-- ⚖️ **Head of Judging Operations @ HackRU**: ran judging for 100+ projects and 400+ participants at NJ's largest hackathon, and rebuilt the plan on the spot when only 20 of 40 judges arrived
-- 🧑‍🏫 **Director of Education · Co-Director of Mentorship @ USACS** (Rutgers' largest CS org, 400+ members): launched Speaker Talks, matched 40+ mentees
-- 🛠️ **UHACCS Lead:** running USACS's beginner-friendly spring hackathon (Feb 2027)
-- 🎯 **Looking for:** Summer 2027 SWE / Data Science / ML internships
+- 🏆 **Tranquility Base:** NASA Space Apps 2026 **Global Nominee** and winner of 2 NYC awards. Built the 3D Moon view (4× faster rendering) and the Gemini assistant (replies cut from 96 s to 2 s).
+- 🔭 **AI Fellow @ Zayi:** co-building a research assistant that finds the right source for **95%** of test questions.
+- 🅿️ **RU ParkSmart:** 1 of 10 students representing Rutgers in the Gemini Campus Club Case Study; covers 26 permit types and 79 lots, with 199 automated tests.
+- 🎓 **Cornell Machine Learning Foundations:** selected from 4,000+ applicants through Break Through Tech AI.
+- 🧑‍🏫 **Leadership:** UHACCS hackathon lead; USACS Director of Education and Co-Director of Mentorship (400+ members); HackRU Head of Judging (100+ projects).
+- 🎯 **Looking for:** Summer 2027 software engineering and machine learning internships.
 
 ## 🚀 Featured Projects
 
