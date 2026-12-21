@@ -17,7 +17,7 @@
 Computer Science and Data Science student at **Rutgers Honors College** (graduating May 2028) who builds full-stack web apps and AI systems.
 
 - 🏆 **Tranquility Base:** NASA Space Apps 2026 **Global Nominee** and winner of 2 NYC awards. Built the 3D Moon view (4× faster rendering) and the Gemini assistant (replies cut from 96 s to 2 s).
-- 🔭 **AI Fellow @ Zayi:** co-building a research assistant that finds the right source for **95%** of test questions.
+- 🔭 **AI Studio Fellow @ Zayi (Aug–Dec 2026):** co-built a research assistant that finds the right page in its top 5 results for **92.5%** of test questions.
 - 🅿️ **RU ParkSmart:** 1 of 10 students representing Rutgers in the Gemini Campus Club Case Study; covers 26 permit types and 79 lots, with 199 automated tests.
 - 🎓 **Cornell Machine Learning Foundations:** selected from 4,000+ applicants through Break Through Tech AI.
 - 🧑‍🏫 **Leadership:** UHACCS hackathon lead; USACS Director of Education and Co-Director of Mentorship (400+ members); HackRU Head of Judging (100+ projects).
@@ -29,7 +29,7 @@ Computer Science and Data Science student at **Rutgers Honors College** (graduat
 |---|---|---|
 | 🏆 [Tranquility Base](https://github.com/rohansh2017/Space-Apps-2026) · [live](https://tranquility-base.rohansh2017.workers.dev) | **NASA Space Apps 2026 Global Nominee. NYC: Best Use of Code & Technology + Best Use of Gemini.** Lunar south-pole landing site navigator: stand on real LRO LOLA terrain in 3D, see the Sun and Earth at their true positions, and find alternative sites and dates when a launch slips | TypeScript, React, three.js, Python, Gemini, Cloudflare Workers |
 | 🅿️ [RU ParkSmart](https://github.com/BrantisIsHacking/ru-parksmart) · [live](https://ru-parksmart--ru-parksmart.us-east4.hosted.app/) | **Gemini Campus Club Case Study.** Tells Rutgers commuters where their permit lets them park, how full each lot will likely be, and when to take the bus instead; Gemini checks a fixed permit-rules engine instead of guessing | Next.js, TypeScript, Gemini, Firebase, Leaflet |
-| [Zayi AI Studio: Agentic Knowledge System](https://github.com/Break-Through-Tech/Zayi-1B-agentic-internal-knowledge-system-for-r-and-d) | Research assistant over ArXiv ML papers that answers with page-level citations; 95% top-5 retrieval on a 40-question benchmark | Python, LangChain, ChromaDB, Gemini |
+| [Zayi AI Studio: Agentic Knowledge System](https://github.com/Break-Through-Tech/Zayi-1B-agentic-internal-knowledge-system-for-r-and-d) | Research assistant over ArXiv ML papers that answers with page-level citations; 92.5% page-level top-5 retrieval on a 40-question benchmark | Python, LangChain, ChromaDB, Gemini |
 | [debate-mate](https://github.com/BrantisIsHacking/debate-mate) | AI debate coach that detects 10+ logical fallacies with 85%+ accuracy | Next.js, TypeScript, Gemini, Snowflake |
 | [airbnb-price-classification](https://github.com/BrantisIsHacking/airbnb-price-classification) | Predicts high-priced NYC Airbnb listings, comparing logistic regression with a neural network | Python, scikit-learn, TensorFlow |
 | [vestibular-problems-detector](https://github.com/BrantisIsHacking/vestibular-problems-detector) | ML prototype that detects vestibular problems in concussion patients from eye-tracking data | Python, Jupyter |
